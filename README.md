@@ -14,8 +14,9 @@ $ wget -q -O - https://raw.githubusercontent.com/anton-johansson/linux-configs/m
 
 ## Complete setups
 
-  * [Ubuntu 24.04 (Noble Numbat)](ubuntu-24.04/)
-  * [Kali Linux 2024.3](kali-2024.3/)
+  * [Ubuntu 26.10 (Stonking Stingray)](ubuntu-26.10/)
+  * ~~[Ubuntu 24.04 (Noble Numbat)](ubuntu-24.04/)~~
+  * ~~[Kali Linux 2024.3](kali-2024.3/)~~
   * ~~[Ubuntu 22.10 (Kinetic Kudo)](ubuntu-22.10/)~~
   * ~~[Ubuntu 18.10 (Cosmic Cuttlefish)](ubuntu-18.10/)~~
   * ~~[Ubuntu 17.10 (Artful Aardvark)](ubuntu-17.10/)~~
