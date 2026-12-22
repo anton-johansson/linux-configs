@@ -34,6 +34,8 @@ update-ca-certificates
  * Docker
  * kubectl
  * helm
+ * Visual Studio Code (MSSQL plugin)
+ * Go (Golang)
 
 
 ## Install Code Claude
