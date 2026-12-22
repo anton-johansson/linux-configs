@@ -12,7 +12,7 @@ echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ $(lsb_rel
 sudo apt update
 
 # Install common software
-sudo apt --yes --force-yes install zsh subversion git meld colordiff curl xclip file-roller dos2unix remmina powershell azure-cli gh glab
+sudo apt --yes --force-yes install zsh subversion git meld colordiff curl xclip file-roller dos2unix remmina powershell azure-cli gh glab mssql-tools18 build-essential
 sudo apt upgrade
 
 # Create directory for additional certificates
