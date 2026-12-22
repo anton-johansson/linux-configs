@@ -59,3 +59,14 @@ Download Java installations from organization and then add them as alternatives:
 ```
 sudo update-alternatives --install /usr/bin/java java <path-to-java>/bin/java 1
 ```
+
+
+## Download MongoDB Compass
+
+https://www.mongodb.com/try/download/compass
+
+Download the latest version and install using:
+
+```shell
+sudo dpkg -i mongodb-compass_1.54.1_amd64.deb
+```
