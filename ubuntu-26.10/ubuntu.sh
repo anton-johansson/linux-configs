@@ -20,7 +20,7 @@ echo "deb [signed-by=/usr/share/keyrings/mongodb-8.0.gpg] https://repo.mongodb.o
 sudo apt update
 
 # Install common software
-sudo apt --yes --force-yes install zsh subversion git meld colordiff xclip file-roller dos2unix remmina powershell azure-cli gh glab mssql-tools18 build-essential mongodb-mongosh
+sudo apt --yes --force-yes install zsh subversion git meld colordiff xclip file-roller dos2unix remmina powershell azure-cli gh glab mssql-tools18 build-essential mongodb-mongosh flameshot
 sudo apt upgrade
 
 # Create directory for additional certificates

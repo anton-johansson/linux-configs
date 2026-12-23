@@ -16,6 +16,7 @@ Provides a bash script for configuring a Ubuntu 26.10 (Stonking Stingray) distri
  * File Roller (archive manager)
  * Remmina (Remote desktop)
  * Azure CLI
+ * Flameshot (snipping/screenshot tool)
 
 
 ## Add certificate authorities
