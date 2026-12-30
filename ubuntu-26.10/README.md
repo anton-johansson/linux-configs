@@ -15,7 +15,8 @@ Provides a bash script for configuring a Ubuntu 26.10 (Stonking Stingray) distri
  * Maven (Java Project Management)
  * File Roller (archive manager)
  * Remmina (Remote desktop)
- * Azure CLI
+ * Azure CLI (cloud control)
+ * Google Cloud CLI (cloud control)
  * Flameshot (snipping/screenshot tool)
 
 
@@ -37,6 +38,7 @@ update-ca-certificates
  * helm
  * Visual Studio Code (MSSQL plugin)
  * Go (Golang)
+ * Google Cloud CLI
 
 
 ## Install Code Claude
